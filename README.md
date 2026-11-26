@@ -34,7 +34,7 @@
 |---|---|---|
 | [Handwritten digit recognition](https://github.com/prantopi/handwritten-digit-recognition) | Keras and scikit-learn neural networks on MNIST | 97.6% test accuracy |
 | [Diabetes prediction](https://github.com/prantopi/diabetes-prediction) | Logistic regression on 100,000 patient records | 96.0% accuracy |
-| [Adaptive learning engine](https://github.com/prantopi/adaptive-learning-engine) | Bayesian knowledge tracing, spaced repetition personalised to each learner's memory, Elo item difficulty and dropout prediction, in NumPy | Kept 300 simulated learners at 91–92% recall with 11% fewer reviews than a shared model |
+| [Adaptive learning engine](https://github.com/prantopi/adaptive-learning-engine) | Bayesian knowledge tracing, spaced repetition personalised to each learner's memory, Elo item difficulty and dropout prediction, in NumPy | In a 300-learner simulation, kept every group at 90.7–92.1% recall with 11% fewer reviews than one shared model |
 
 ### Private projects
 
